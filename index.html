@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>peron</title>
+        <style>
+            body {
+                max-width: 720px;
+                margin: 0 auto;
+                padding: 24px;
+                font-family: system-ui, sans-serif;
+                line-height: 1.8;
+                color: #222;
+                background: #f8f8f8;
+            }
+            a {
+                color: #2b6cb0;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>peron</h1>
+        <ul>
+            <li><a href="chapter1.html">1</a></li>
+            <li><a href="chapter2.html">2</a></li>
+        </ul>
+
+        <div id="waline"></div>
+        <script type="module">
+            import { init } from "https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js";
+            init({
+                el: "#waline",
+                serverURL: "这里填你后面 Waline 地址",
+            });
+        </script>
+    </body>
+</html>
